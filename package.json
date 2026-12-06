@@ -21,7 +21,7 @@
     "devDependencies": {
         "@commitlint/cli": "^21.3.0",
         "@commitlint/config-conventional": "^21.3.0",
-        "renovate": "^45.15.3",
+        "renovate": "^45.16.1",
         "simple-git-hooks": "^2.14.0"
     },
     "commitlint": {
